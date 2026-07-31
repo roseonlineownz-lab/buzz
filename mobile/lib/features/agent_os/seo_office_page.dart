@@ -10,7 +10,7 @@ import 'package:webview_flutter/webview_flutter.dart';
 class SeoOfficePage extends StatefulWidget {
   const SeoOfficePage({super.key});
 
-  static const nativeUri = 'http://100.120.125.77:3010/office';
+  static const nativeUri = 'http://100.93.248.34:3010/office';
 
   @override
   State<SeoOfficePage> createState() => _SeoOfficePageState();
