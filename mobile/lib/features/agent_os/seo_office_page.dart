@@ -10,7 +10,15 @@ import 'package:webview_flutter/webview_flutter.dart';
 class SeoOfficePage extends StatefulWidget {
   const SeoOfficePage({super.key});
 
-  static const nativeUri = 'http://100.93.248.34:3010/office';
+  /// Override at build time with:
+  /// `--dart-define=NOVA_SEO_OFFICE_URL=https://.../office`.
+  ///
+  /// Keep the currently working tailnet endpoint as the safe default so
+  /// existing APKs remain compatible when no build-time override is passed.
+  static const nativeUri = String.fromEnvironment(
+    'NOVA_SEO_OFFICE_URL',
+    defaultValue: 'http://100.93.248.34:3010/office',
+  );
 
   @override
   State<SeoOfficePage> createState() => _SeoOfficePageState();
